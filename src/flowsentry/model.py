@@ -1,0 +1,13 @@
+"""Core immutable records used by FlowSentry."""
+
+from __future__ import annotations
+
+from dataclasses import dataclass
+from datetime import datetime
+
+
+@dataclass(frozen=True, slots=True)
+class Reading:
+    site_id: str
+    timestamp: datetime
+    liters: float
